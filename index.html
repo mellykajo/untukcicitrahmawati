@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Citra</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+</head>
+<body style="background-image: url(https://images.squarespace-cdn.com/content/v1/5fe4caeadae61a2f19719512/44b57cab-0de0-4f50-bd9a-45fc1e490b26/Gon+%26+Killua?format=2500w)"
+class="flex justify-center h-screen items-center image-center"
+>
+    <div class="bg-white border px-10 py-8 border-4 border-blue-300 shadow-lg shadow-blue-300 rounded-xl text-center animate__animated animate__backInUp m-8 w-80" id="kartu">
+        <h1 class="text-3xl">Selamat Ultah</h1>
+        <h1 class="text-4xl text-blue-500 font-bold animate__animated animate__heartBeat animate__infinite">Citra Rahmawati</h1>
+        
+        <button class="p-2 bg-blue-600 text-white rounded mt-5 hover:bg-blue-900 transition ease-in w-full animate__animated animate__delay-1s animate__tada" onclick="ubahKartu()"> pencet akuu </button>
+    </div>
+   
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+    <script>confetti({
+  particleCount: 100,
+  spread: 70,
+  origin: { y: 0.6 },
+});
+    let kartu = document.getElementById("kartu");
+    function ubahKartu() {
+    kartu.innerHTML = ` <h1 class="font-semibold text-wrap animate__animated animate__zoomIn"> halo ciii, apakabar?? mmff ni yh telat bgtt masih belajar. maaf ucapannya segini doang, tpi intinya habede yahhh. cie yang tambah tua, semoga bisa lulus cepat dari ph, cepat dapat kerja, dan cepat menjadi miliarder eaaa. sehat-sehat ya ciii! makasih udah mw pungut ak dan jdi teman aku <3333 milovu somattt happyy birthdayyy yayyyy</h1>
+    <h2 class=""mt-3 animate__animated animate__fadeIn> dari : epin internet </h2>
+    <button class="p-2 bg-slate-600 text-white rounded mt-5 hover:bg-blue-900 transition ease-in w-full animate__animated animate__delay-1s animate__tada" onclick= "refresh()"> tutuppp </button>
+    `;
+    
+}
+    function refresh() {
+        location.reload();
+    }
+</script>
+</body>
+</html>
